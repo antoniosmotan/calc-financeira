@@ -1,0 +1,1 @@
+Versão 2.0: usuários com foto, PIN e impressão digital, índices do Banco Central atualizados ao entrar e ajustes de layout.

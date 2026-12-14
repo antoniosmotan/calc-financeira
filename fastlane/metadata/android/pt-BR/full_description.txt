@@ -1,0 +1,14 @@
+CALC FINANCEIRA é uma calculadora financeira para Android, em português, feita para o dia a dia de quem estuda e trabalha com finanças no Brasil.
+
+Recursos:
+- Juros simples e compostos, com valor presente, valor futuro, taxa, período e prestação
+- Investimentos com aportes, correção pela inflação e meta
+- Empréstimo SAC e Price, com tabela de amortização, CET, antecipação, saldo devedor e comparação entre sistemas
+- VPL, TIR e payback
+- Índices oficiais do Banco Central (Selic, CDI, poupança e IPCA) atualizados ao abrir o app, com data e hora; sem internet, mostra o último valor obtido
+- Vários usuários no mesmo aparelho, cada um com foto, histórico, cálculos salvos e ajustes próprios
+- Proteção opcional com PIN e impressão digital
+- Histórico e cálculos salvos com busca, filtros, grupos e exportação em CSV e PDF
+- Análises com gráficos
+
+Os dados ficam no aparelho. A internet é usada apenas para buscar os índices do Banco Central.

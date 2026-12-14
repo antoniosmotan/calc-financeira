@@ -1,7 +1,4 @@
-out/
-*.apk
-*.idsig
-*.keystore
-*.jks
-res/mipmap-*/
-assets/icone.png
+local.properties
+.gradle/
+build/
+app/build/

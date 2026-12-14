@@ -1,0 +1,1 @@
+Versão 2.1: reorganização do projeto no formato Gradle padrão e metadados da loja, em preparação para publicação no F-Droid. Sem mudança de funcionalidades.

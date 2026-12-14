@@ -1,0 +1,14 @@
+CALC FINANCEIRA is a financial calculator for Android, in Portuguese, made for everyday study and work with finance in Brazil.
+
+Features:
+- Simple and compound interest, with present value, future value, rate, period and payment
+- Investments with contributions, inflation adjustment and goal
+- SAC and Price loans, with amortization table, CET, early payment, outstanding balance and comparison between systems
+- NPV, IRR and payback
+- Official Banco Central do Brasil indices (Selic, CDI, savings and IPCA) updated when the app opens, with date and time; offline it shows the last fetched values
+- Multiple users on the same device, each with photo, history, saved calculations and own settings
+- Optional PIN and fingerprint protection
+- History and saved calculations with search, filters, groups and CSV/PDF export
+- Analyses with charts
+
+Data stays on the device. Internet is used only to fetch Banco Central indices.

@@ -1,0 +1,1 @@
+Version 2.1: project reorganized into the standard Gradle layout with store metadata, preparing for F-Droid publication. No feature changes.
