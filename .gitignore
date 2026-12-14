@@ -1,0 +1,7 @@
+out/
+*.apk
+*.idsig
+*.keystore
+*.jks
+res/mipmap-*/
+assets/icone.png
